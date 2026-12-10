@@ -35,7 +35,7 @@ python3 <sla-bootcamp>/scripts/case_standard.py . --site https://nbnayak88.githu
 ```
 
 Where the content lives:
-- `scripts/scm/proc_content.py`: streams, sector vocabulary and prompt kinds.
+- `scripts/scm/scm_content.py`: streams, sector vocabulary and prompt kinds.
 - `scripts/scm/scmxx_content.py`: stream-specific content (stages, roles, AI use cases, fit-gap and narrative).
 
 Pages publish via `.github/workflows/pages.yml`, so set Settings → Pages → Source to GitHub Actions.
